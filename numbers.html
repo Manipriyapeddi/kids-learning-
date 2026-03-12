@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Learn Numbers</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Learn Numbers 1 to 100</h1>
+
+    <!-- Loop through numbers from app.py -->
+    {% for number in numbers %}
+        {% if number <= 20 %}
+            <p>{{ number }} - {{ num_words[number] }}</p>
+        {% else %}
+            <p>{{ number }}</p>
+        {% endif %}
+    {% endfor %}
+
+    <a href="/" class="button">Back to Home</a>
+</body>
+</html>

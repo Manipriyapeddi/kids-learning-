@@ -1,0 +1,38 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8DC; /* light cream background */
+    text-align: center;
+    padding: 50px;
+}
+
+/* Headings */
+h1 {
+    color: #FF4500; /* orange-red */
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+/* Buttons / links */
+.button {
+    display: inline-block;
+    background-color: #1E90FF; /* dodger blue */
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 24px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #104E8B; /* darker blue on hover */
+}
+
+/* Paragraphs */
+p {
+    font-size: 22px;
+    color: #333;
+    margin: 8px 0;
+}
